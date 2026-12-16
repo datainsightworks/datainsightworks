@@ -1,8 +1,12 @@
+<div align="center">
+
 # Hi, I'm Edna 👋
 
 **AI & Business Analytics · Data · Applied Research**
 
 *Interested in how data and AI can help understand complex problems and support better decisions.*
+
+</div>
 
 ## About Me
 

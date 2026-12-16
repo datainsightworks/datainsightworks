@@ -23,15 +23,9 @@ My background combines **business analysis, data analytics, project management, 
 
 ## Tech & Tools
 
-**Programming & Data:** Python · SQL · R
+**Programming, AI & Big Data:** Python · SQL · R · Machine Learning · NLP · LLMs · RAG · Spark · Hadoop
 
-**AI & Machine Learning:** Machine Learning · NLP · Generative AI · LLMs · RAG
-
-**Big Data Technologies:** Apache Spark · Apache Hadoop
-
-**Analytics & Visualization:** Power BI · Tableau · Dataiku · Power Query · Excel
-
-**Development & Workflow:** Git · GitHub · Jira
+**Analytics & Tools:** Power BI · Tableau · Dataiku · Power Query · Excel · Git · GitHub · Jira
 
 ## Selected Projects
 

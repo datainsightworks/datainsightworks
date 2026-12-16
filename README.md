@@ -23,7 +23,6 @@ My background combines **business analysis, data analytics, project management, 
 ## Tech & Tools
 
 - **Programming, AI & Big Data:** Python · SQL · R · Machine Learning · NLP · LLMs · RAG · Spark · Hadoop
-
 - **Analytics & Tools:** Power BI · Tableau · Dataiku · Power Query · Excel · Git · GitHub · Jira
 
 ## Selected Projects

@@ -18,8 +18,7 @@ My background combines **business analysis, data analytics, project management, 
 
 - **Data & Business Analytics:** Performance analysis, reporting, and data-driven decision-making.
 - **AI & Machine Learning:** NLP, generative AI, predictive modeling, and conversational applications.
-- **Customer & Behavioral Analytics:** Understanding patterns, customer experiences, and human behavior through data.
-- **Applied Research:** Exploring how analytical methods can support better decisions and solve complex problems.
+- **Customer & Behavioral Analytics:** Understanding patterns and human behavior through data.
 
 ## Tech & Tools
 

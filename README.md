@@ -22,16 +22,12 @@ My background combines **business analysis, data analytics, project management, 
 
 ## Tech & Tools
 
-**Programming, AI & Big Data:** Python · SQL · R · Machine Learning · NLP · LLMs · RAG · Spark · Hadoop
+- **Programming, AI & Big Data:** Python · SQL · R · Machine Learning · NLP · LLMs · RAG · Spark · Hadoop
 
-**Analytics & Tools:** Power BI · Tableau · Dataiku · Power Query · Excel · Git · GitHub · Jira
+- **Analytics & Tools:** Power BI · Tableau · Dataiku · Power Query · Excel · Git · GitHub · Jira
 
 ## Selected Projects
 
 - **Educational AI Chatbot:** Co-developed a conversational AI solution for history learning.
 - **Conversational AI & Recommendation Prototype:** Designed a prototype combining NLP and personalized recommendations.
 - **Data & Analytics Projects:** Applied statistical modeling, machine learning, and data visualization to business and analytical challenges.
-
----
-
-*Exploring the intersection of data, AI, and decision-making to address real-world challenges.*
